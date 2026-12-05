@@ -33,7 +33,7 @@ Beyond Orangee, I build a portfolio of AI-native applications, production bots, 
 
 ### Bots & automation
 
-- **Telegram Bot Suite:** A collection of purpose-built Telegram bots for everyday workflows, including a production PTCG Pocket bot for daily task automation and tracking, account status management, and card collection tracking, with access control and persistent SQLite storage.
+- **Telegram Bot Suite:** A collection of purpose-built Telegram bots for everyday workflows, including a production Pokémon TCG Pocket (PTCG) bot for daily task tracking, account status management, and card collection tracking, with access control and persistent SQLite storage.
 
 ### Crypto & agentic finance
 
@@ -42,7 +42,7 @@ Beyond Orangee, I build a portfolio of AI-native applications, production bots, 
 
 ### Real estate intelligence
 
-- **Singapore Property Intelligence:** A suite of property decision-support tools, including the Singapore Property Investment Overview and Condo Evaluation Tracker. Combines market research, comparable transactions, rental yield and financing analysis, interactive cost calculations, project and unit-level scoring, and forward supply assessment to support structured investment decisions.
+- **Singapore Property Intelligence:** A property research bot and suite of decision-support tools, including the Singapore Property Investment Overview and Condo Evaluation Tracker. Combines market research, comparable transactions, rental yield and financing analysis, interactive cost calculations, project and unit-level scoring, and forward supply assessment to support structured investment decisions.
 
 ## 🛠️ How I build
 
