@@ -22,13 +22,20 @@ I'm building Orangee from the ground up, across product strategy, mobile enginee
 
 **[Explore Orangee →](https://orangee.ai)**
 
+## ⚡ Other builds & experiments
+
+Beyond Orangee, I build tools and run hands-on technical experiments across automation, AI agents, and blockchain.
+
+- **Telegram Automation Bot** — A Python-based, access-controlled bot for Pokémon TCG Pocket, with persistent task tracking, account status management, and collection tracking backed by SQLite. Designed for self-hosted operation.
+- **Agentic Wallet Experiments** — Exploring AI agents as on-chain actors through real blockchain transactions, wallet integrations, explicit authorization boundaries, and transaction verification.
+
 ## 🛠️ How I build
 
 - **AI-native engineering:** Coding agents, agent-assisted debugging, architecture reviews, automated verification, and iterative product development.
 - **End-to-end product development:** Product discovery, UX, mobile apps, backend systems, and release workflows.
 - **Applied AI:** Multimodal experiences, model evaluation, structured AI outputs, and reliable AI-powered user interactions.
 
-**Core stack:** TypeScript · React Native · Expo · Supabase · PostgreSQL · Cloudflare Workers · LLM APIs
+**Core stack:** TypeScript · Python · React Native · Expo · Supabase · PostgreSQL · SQLite · Cloudflare Workers · LLM APIs
 
 ## 🔭 What I'm exploring next
 
