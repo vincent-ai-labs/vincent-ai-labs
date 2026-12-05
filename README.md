@@ -1,8 +1,12 @@
-# Building AI-native products that make everyday life better
+# Understand complex systems. Build better ones.
 
-I'm an independent AI-native founder and product builder based in Singapore, with nine years of experience in technology and a background in product management.
+**Product strategist · AI-native founder · Systems builder**
 
-I build real products end to end — from identifying problems and designing user experiences to engineering, testing, and deployment. AI coding agents are an integral part of how I work, enabling me to operate across the entire product development lifecycle as a solo builder.
+I'm an independent product builder based in Singapore, with nine years of experience in technology and a background in product management.
+
+My craft is understanding complex problems, finding the structures and constraints that matter, and turning that understanding into products and systems that work in the real world. My experience spans business strategy, product design, cross-functional execution, and hands-on AI-native software development.
+
+I'm driven by curiosity, creation, and the pursuit of mastery. AI gives me a new way to translate ideas into working software, learn from real use, and tackle problems across domains.
 
 ## 🚀 Flagship project — Orangee
 
@@ -46,23 +50,25 @@ Beyond Orangee, I build a portfolio of AI-native applications, production bots, 
 
 ## 🛠️ How I build
 
-- **AI-native engineering:** Coding agents, agent-assisted debugging, architecture reviews, automated verification, and iterative product development.
-- **End-to-end product development:** Product discovery, UX, mobile apps, backend systems, and release workflows.
-- **Applied AI:** Multimodal experiences, model evaluation, structured AI outputs, and reliable AI-powered user interactions.
-- **AI-native personal software:** Rapid app creation and iteration with tools such as Muse AI, turning real-life needs into working applications and reusable product patterns.
+My approach combines strategic systems thinking with hands-on execution:
+
+- **Understand:** Map the problem, identify the real bottleneck, and separate assumptions from evidence.
+- **Design:** Turn complexity into clear models, useful mechanisms, and intuitive product experiences.
+- **Build:** Use software, AI agents, and automation to make ideas work — independently or in collaboration with others.
+- **Validate & evolve:** Learn from actual usage, measure outcomes, and improve the system rather than simply adding features.
 
 **Core stack:** TypeScript · Python · React Native · Expo · Supabase · PostgreSQL · SQLite · Cloudflare Workers · LLM APIs
 
 **Additional platforms:** Telegram Bot API · Muse AI · Agentic Wallet integrations
 
-## 🔭 What I'm exploring next
+## 🔭 Areas of exploration
 
-- AI companions that become more useful through ongoing personal context and feedback
-- Agentic workflows that enable individuals and small teams to build and operate ambitious products
-- Reusable developer tools and agent skills derived from real-world product development
-
-I'm particularly interested in turning practical lessons from building with AI into tools and workflows that other builders can use.
+- **AI-native products & agents:** Personal AI companions, reliable agent workflows, and software that adapts to the people using it.
+- **Domain-specific systems:** Applying product thinking and AI to improve how complex industries and everyday workflows operate.
+- **Personal software:** Turning individual needs into working applications through rapid design, real-world use, and iteration.
+- **Human learning & decision-making:** Exploring the intersection of technology, philosophy, psychology, and education to better understand how people think, learn, and act.
+- **Open-source developer tools:** Turning reusable lessons from real-world building into skills, tools, and playbooks for other creators.
 
 ---
 
-**Build real products. Learn from real users. Make AI useful in everyday life.**
+**Stay curious. Build with purpose. Let reality shape the next iteration.**
