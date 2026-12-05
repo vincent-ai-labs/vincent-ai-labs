@@ -22,20 +22,38 @@ I'm building Orangee from the ground up, across product strategy, mobile enginee
 
 **[Explore Orangee →](https://orangee.ai)**
 
-## ⚡ Other builds & experiments
+## ⚡ Selected projects & products
 
-Beyond Orangee, I build tools and run hands-on technical experiments across automation, AI agents, and blockchain.
+Beyond Orangee, I build a portfolio of AI-native applications, production bots, automation systems, and decision-support tools across health, gaming, finance, and real estate.
 
-- **Telegram Automation Bot** — A Python-based, access-controlled bot for Pokémon TCG Pocket, with persistent task tracking, account status management, and collection tracking backed by SQLite. Designed for self-hosted operation.
-- **Agentic Wallet Experiments** — Exploring AI agents as on-chain actors through real blockchain transactions, wallet integrations, explicit authorization boundaries, and transaction verification.
+### Health & personal software
+
+- **TAS — The Awakening Strength:** A gamified strength-training app built with Muse AI, turning real workouts into an RPG-inspired experience with 28 skills, adaptive training rotations, quests, personal records, and a boss progression system. Progress is grounded in actual training data rather than artificial XP or streaks. Built without writing code and refined through real gym sessions.
+- **Calorie Tracker:** A personal nutrition-tracking app built with Muse AI for recording daily calorie intake, designed around everyday use.
+
+### Bots & automation
+
+- **Telegram Bot Suite:** A collection of purpose-built Telegram bots for everyday workflows, including a production PTCG Pocket bot for daily task automation and tracking, account status management, and card collection tracking, with access control and persistent SQLite storage.
+
+### Crypto & agentic finance
+
+- **Crypto Intelligence & Opportunities:** A daily crypto intelligence system covering market developments, exchange campaigns, rate comparisons, and opportunities across platforms, turning fragmented information into actionable research and capital-allocation decision support.
+- **Agentic Wallet:** Hands-on development of AI-agent-driven blockchain workflows using wallet integrations, real on-chain swaps, explicit transaction authorization, and on-chain execution verification.
+
+### Real estate intelligence
+
+- **Singapore Property Intelligence:** A suite of property decision-support tools, including the Singapore Property Investment Overview and Condo Evaluation Tracker. Combines market research, comparable transactions, rental yield and financing analysis, interactive cost calculations, project and unit-level scoring, and forward supply assessment to support structured investment decisions.
 
 ## 🛠️ How I build
 
 - **AI-native engineering:** Coding agents, agent-assisted debugging, architecture reviews, automated verification, and iterative product development.
 - **End-to-end product development:** Product discovery, UX, mobile apps, backend systems, and release workflows.
 - **Applied AI:** Multimodal experiences, model evaluation, structured AI outputs, and reliable AI-powered user interactions.
+- **AI-native personal software:** Rapid app creation and iteration with tools such as Muse AI, turning real-life needs into working applications and reusable product patterns.
 
 **Core stack:** TypeScript · Python · React Native · Expo · Supabase · PostgreSQL · SQLite · Cloudflare Workers · LLM APIs
+
+**Additional platforms:** Telegram Bot API · Muse AI · Agentic Wallet integrations
 
 ## 🔭 What I'm exploring next
 
