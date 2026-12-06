@@ -2,7 +2,7 @@
 
 **Product strategist · AI-native founder · Systems builder**
 
-I'm an independent product builder based in Singapore, with nine years of experience in technology and a background in product management.
+I'm an independent product builder with ten years of experience in technology and a background in product management.
 
 My craft is understanding complex problems, finding the structures and constraints that matter, and turning that understanding into products and systems that work in the real world. My experience spans business strategy, product design, cross-functional execution, and hands-on AI-native software development.
 
@@ -32,8 +32,8 @@ Beyond Orangee, I build a portfolio of AI-native applications, production bots, 
 
 ### Health & personal software
 
-- **TAS — The Awakening Strength:** A gamified strength-training app built with Muse AI, turning real workouts into an RPG-inspired experience with 28 skills, adaptive training rotations, quests, personal records, and a boss progression system. Progress is grounded in actual training data rather than artificial XP or streaks. Built without writing code and refined through real gym sessions.
-- **Calorie Tracker:** A personal nutrition-tracking app built with Muse AI for recording daily calorie intake, designed around everyday use.
+- **TAS — The Awakening Strength:** A gamified strength-training app that turns real workouts into an RPG-inspired experience with 31 skills, adaptive training rotations, quests, personal records, and a boss progression system. Progress is grounded in actual training data rather than artificial XP or streaks, with the experience refined through real gym sessions.
+- **Calorie Tracker:** A custom-built Telegram bot for personal nutrition tracking, designed to make recording daily calorie intake simple and convenient.
 
 ### Bots & automation
 
@@ -59,7 +59,7 @@ My approach combines strategic systems thinking with hands-on execution:
 
 **Core stack:** TypeScript · Python · React Native · Expo · Supabase · PostgreSQL · SQLite · Cloudflare Workers · LLM APIs
 
-**Additional platforms:** Telegram Bot API · Muse AI · Agentic Wallet integrations
+**Additional platforms:** Telegram Bot API · Agentic Wallet integrations
 
 ## 🔭 Areas of exploration
 
