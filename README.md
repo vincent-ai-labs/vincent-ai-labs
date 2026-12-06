@@ -33,11 +33,13 @@ Beyond Orangee, I build a portfolio of AI-native applications, production bots, 
 ### Health & personal software
 
 - **TAS — The Awakening Strength:** A gamified strength-training app that turns real workouts into an RPG-inspired experience with 31 skills, adaptive training rotations, quests, personal records, and a boss progression system. Progress is grounded in actual training data rather than artificial XP or streaks, with the experience refined through real gym sessions.
-- **Calorie Tracker:** A custom-built Telegram bot for personal nutrition tracking, designed to make recording daily calorie intake simple and convenient.
 
 ### Bots & automation
 
-- **Telegram Bot Suite:** A collection of purpose-built Telegram bots for everyday workflows, including a production Pokémon TCG Pocket (PTCG) bot for daily task tracking, account status management, and card collection tracking, with access control and persistent SQLite storage.
+**Telegram Bot Suite:** A collection of purpose-built Telegram bots for everyday workflows, including:
+
+- **Calorie Tracker:** A custom-built Telegram bot for personal nutrition tracking, designed to make recording daily calorie intake simple and convenient.
+- **Pokémon TCG Pocket (PTCG) Bot:** A production bot for daily task tracking, account status management, and card collection tracking, with access control and persistent SQLite storage.
 
 ### Crypto & agentic finance
 
